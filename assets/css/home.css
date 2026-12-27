@@ -98,6 +98,7 @@
   border: 1px solid var(--line-strong);
   box-shadow: var(--shadow-panel);
   perspective: 1300px;
+  container-type: size;
 }
 .layers__scene::before {
   content: "";
@@ -156,8 +157,8 @@
 .layers__stack {
   position: absolute;
   left: 50%;
-  top: 53%;
-  width: min(58%, 322px);
+  top: calc(50% - 7px);
+  width: min(55%, 310px, 82cqh);
   aspect-ratio: 1.52 / 1;
   transform-style: preserve-3d;
   transform: translate(-50%, -50%) rotateX(57deg) rotateZ(-36deg);
@@ -174,11 +175,12 @@
   background: var(--paper-2);
   border: 1.5px solid var(--ink);
   box-shadow: 5px 5px 0 rgba(16, 17, 19, .10);
-  transform: translateZ(calc(var(--z, 0) * 35px));
+  /* Слои стоят стопкой вокруг центра: без смещения вверх при подъёме активного листа */
+  transform: translateZ(calc((var(--z, 0) - 2) * 35px));
   transition: transform .55s var(--ease), border-color .25s, background-color .25s, box-shadow .25s;
 }
 .layer-sheet.is-active {
-  transform: translateZ(calc(var(--z, 0) * 35px + 9px));
+  transform: translateZ(calc((var(--z, 0) - 2) * 35px + 9px));
   border-color: var(--accent);
   background: #FFFFFF;
   box-shadow: 0 0 0 2px var(--accent), 7px 7px 0 rgba(255, 74, 28, .18);
@@ -322,7 +324,6 @@
   .hero__lead br { display: none; }
   .hero__actions .btn { flex: 1 1 auto; }
   .layers__scene { height: 292px; }
-  .layers__stack { width: min(62%, 262px); top: 52%; }
   .layers__coord { left: 12px; top: 11px; }
   .layers__temp { right: 12px; top: 11px; }
   .layers__tabs {
