@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Исследования – Слой · демо-концепт</title>
+  <meta name="description" content="Два демо-исследования студии «Слой»: GEO в малом бизнесе (2025 и 2026) и критерии выбора подрядчика. Вымышленные данные для портфолио.">
+  <meta name="theme-color" content="#F3F3EF">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/tektur-cyrillic-400-900.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/golos-text-cyrillic-400-900.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/research.css">
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/research.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <div class="demo-bar" role="note">
+    <div class="container demo-bar__inner">
+      <span class="demo-bar__dot" aria-hidden="true"></span>
+      <p><strong>Демо-концепт.</strong> «Слой» – вымышленная студия. Исследования, цифры и респонденты придуманы для портфолио и не являются рыночной статистикой.</p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Слой – на главную">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" fill="#101113"/>
+          <path d="M6 12.5 16 7l10 5.5L16 18 6 12.5Z" fill="#FF4A1C"/>
+          <path d="m6 17.5 10 5.5 10-5.5" fill="none" stroke="#F3F3EF" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="m6 22.5 10 5.5 10-5.5" fill="none" stroke="#F3F3EF" stroke-width="2.4" stroke-linejoin="round" opacity=".55"/>
+        </svg>
+        <span class="brand__name">Слой</span>
+        <span class="brand__tag">демо</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <ul class="nav__list" id="site-menu">
+          <li class="nav__item"><a class="nav__link" href="services.html">Услуги</a></li>
+          <li class="nav__item"><a class="nav__link" href="cases.html">Кейсы</a></li>
+          <li class="nav__item"><a class="nav__link" href="blog/index.html">Блог</a></li>
+          <li class="nav__item"><a class="nav__link" href="research.html" aria-current="page">Исследования</a></li>
+          <li class="nav__item"><a class="nav__link" href="contacts.html">Контакты</a></li>
+          <li class="nav__item nav__mobile-only">
+            <a class="btn btn--primary btn--block" href="contacts.html#lead">Обсудить проект</a>
+            <p class="nav__mobile-note">Пн–Пт, 10:00–19:00 МСК<br>hello@sloy.example</p>
+          </li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--primary btn--sm header__cta" href="contacts.html#lead">Обсудить проект</a>
+        <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ Шапка ============ -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="crumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a>
+          <span class="crumbs__sep" aria-hidden="true">/</span>
+          <span aria-current="page">Исследования</span>
+        </nav>
+        <span class="kicker">Демо-исследования</span>
+        <h1 class="page-hero__title" id="page-title" style="margin-top:16px;">Как бизнес выбирает студию и относится к GEO</h1>
+        <p class="page-hero__lead">Два коротких опроса, которые помогают говорить с клиентом на одном языке. Переключите год в первом исследовании – и увидите, как менялись ответы.</p>
+        <p class="page-hero__note">Опросы, выборки, проценты и компании вымышлены для портфолио. Цифры демонстрируют логику мышления, а не состояние рынка.</p>
+        <div class="study-jump" aria-label="Перейти к исследованию">
+          <a href="#geo-2026"><span>01</span> GEO в малом бизнесе</a>
+          <a href="#vybor-podryadchika"><span>02</span> Почему выбирают подрядчика</a>
+          <a href="#metodologiya"><span>03</span> Методология</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Исследование 1 ============ -->
+    <section class="study" id="geo-2026" aria-labelledby="study-geo-title">
+      <div class="container">
+        <header class="study-head">
+          <div>
+            <div class="study-head__meta">
+              <span class="study-head__num">Исследование 01</span>
+              <span class="tag-row"><span class="tag">GEO</span><span class="tag">ИИ-поиск</span><span class="tag">B2B</span></span>
+              <span>2025 и 2026 · n = 120 и 240</span>
+            </div>
+            <h2 id="study-geo-title">GEO в малом бизнесе: слышали, но ещё не делают</h2>
+          </div>
+          <p class="study-head__summary">Опрос владельцев и руководителей малого бизнеса. Спросили, знают ли они, что такое GEO, считают ли ИИ-поиск важным и тратят ли на него бюджет.</p>
+        </header>
+
+        <div class="data-panel" data-geo-study data-active="2026">
+          <div class="data-panel__top">
+            <span class="data-panel__badge">Демо-опрос · объясняем, как читать цифры</span>
+            <div class="year-switch" role="group" aria-label="Год исследования">
+              <button class="year-switch__btn" type="button" data-year="2025" aria-pressed="false">2025</button>
+              <button class="year-switch__btn" type="button" data-year="2026" aria-pressed="true">2026</button>
+            </div>
+          </div>
+
+          <div class="data-panel__grid">
+            <div class="data-highlight" aria-live="polite">
+              <span class="data-highlight__label">Главная цифра · <span data-geo-year>2026</span></span>
+              <strong class="data-highlight__big"><span data-geo-big>61</span><small>%</small></strong>
+              <span class="data-highlight__caption" data-geo-big-label>знают, что такое GEO</span>
+              <p class="data-highlight__note" data-geo-note>Знание выросло в полтора раза, но до действий доходит меньше трети: отдельный бюджет есть лишь у каждого пятого.</p>
+            </div>
+
+            <div class="bars" aria-label="Ответы респондентов в процентах. Переключатель года меняет значения">
+              <div class="bar-row" data-metric data-2025="38" data-2026="61">
+                <div class="bar-row__head"><span class="bar-row__label">Знают, что такое GEO</span><strong class="bar-row__value">61%</strong></div>
+                <div class="bar-row__track" aria-hidden="true"><span class="bar-row__fill" style="width:61%"></span></div>
+              </div>
+              <div class="bar-row" data-metric data-2025="29" data-2026="43">
+                <div class="bar-row__head"><span class="bar-row__label">Считают ИИ-поиск важным для продаж</span><strong class="bar-row__value">43%</strong></div>
+                <div class="bar-row__track" aria-hidden="true"><span class="bar-row__fill" style="width:43%"></span></div>
+              </div>
+              <div class="bar-row" data-metric data-2025="17" data-2026="34">
+                <div class="bar-row__head"><span class="bar-row__label">Проверяли, что о них говорят ИИ-ассистенты</span><strong class="bar-row__value">34%</strong></div>
+                <div class="bar-row__track" aria-hidden="true"><span class="bar-row__fill" style="width:34%"></span></div>
+              </div>
+              <div class="bar-row" data-metric data-2025="15" data-2026="27">
+                <div class="bar-row__head"><span class="bar-row__label">Планируют заняться GEO в ближайшие полгода</span><strong class="bar-row__value">27%</strong></div>
+                <div class="bar-row__track" aria-hidden="true"><span class="bar-row__fill" style="width:27%"></span></div>
+              </div>
+              <div class="bar-row" data-metric data-2025="9" data-2026="19">
+                <div class="bar-row__head"><span class="bar-row__label">Выделяют на GEO отдельный бюджет</span><strong class="bar-row__value">19%</strong></div>
+                <div class="bar-row__track" aria-hidden="true"><span class="bar-row__fill" style="width:19%"></span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="data-panel__foot">
+            <span>Выборка: <b data-geo-n>240</b> респондента · несколько ответов на человека</span>
+            <span>Погрешность ±<b data-geo-err>6</b> п.п. · демо-данные для портфолио</span>
+          </div>
+        </div>
+
+        <div class="takeaways">
+          <div class="takeaway">
+            <span class="takeaway__num">Вывод 01</span>
+            <h3>«Слышали» – не значит «делают»</h3>
+            <p>Разрыв между знанием и проверкой ИИ-ответов – больше половины респондентов. Первый шаг к GEO не бюджет, а честная точка отсчёта.</p>
+          </div>
+          <div class="takeaway">
+            <span class="takeaway__num">Вывод 02</span>
+            <h3>Бюджет появляется последним</h3>
+            <p>Сначала предприниматель проверяет базу – сайт, карты, отзывы. Отдельная строка на GEO появляется, когда виден эффект от этих шагов.</p>
+          </div>
+          <div class="takeaway">
+            <span class="takeaway__num">Вывод 03</span>
+            <h3>Сначала база, потом GEO</h3>
+            <p>Если сайт без цен и понятных ответов, ассистенту нечего цитировать. Поэтому в работе GEO всегда идёт после SEO и контента.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Исследование 2 ============ -->
+    <section class="study study--white" id="vybor-podryadchika" aria-labelledby="study-choice-title">
+      <div class="container">
+        <header class="study-head">
+          <div>
+            <div class="study-head__meta">
+              <span class="study-head__num">Исследование 02</span>
+              <span class="tag-row"><span class="tag">Подрядчик</span><span class="tag">Выбор студии</span></span>
+              <span>2026 · n = 180</span>
+            </div>
+            <h2 id="study-choice-title">Почему малый бизнес выбирает именно этого подрядчика</h2>
+          </div>
+          <p class="study-head__summary">Спросили у предпринимателей, что для них важно при выборе студии или фрилансера. Можно было выбрать несколько критериев – поэтому сумма больше 100%.</p>
+        </header>
+
+        <div class="study-grid">
+          <div class="bars-card">
+            <div class="bars-card__head">
+              <span>Что важно при выборе подрядчика</span>
+              <span><b>n = 180</b> · демо</span>
+            </div>
+            <div class="bars bars--static" aria-label="Что важно при выборе подрядчика, в процентах">
+              <div class="bar-row">
+                <div class="bar-row__head"><span class="bar-row__label">Понятные примеры работ</span><strong class="bar-row__value">78%</strong></div>
+                <div class="bar-row__track" aria-hidden="true"><span class="bar-row__fill" style="--v:78%"></span></div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-row__head"><span class="bar-row__label">Прозрачная цена или вилка в смете</span><strong class="bar-row__value">71%</strong></div>
+                <div class="bar-row__track" aria-hidden="true"><span class="bar-row__fill" style="--v:71%"></span></div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-row__head"><span class="bar-row__label">Отзывы и рекомендации знакомых</span><strong class="bar-row__value">54%</strong></div>
+                <div class="bar-row__track" aria-hidden="true"><span class="bar-row__fill" style="--v:54%"></span></div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-row__head"><span class="bar-row__label">Понятные сроки запуска</span><strong class="bar-row__value">49%</strong></div>
+                <div class="bar-row__track" aria-hidden="true"><span class="bar-row__fill" style="--v:49%"></span></div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-row__head"><span class="bar-row__label">Личный контакт с исполнителем</span><strong class="bar-row__value">36%</strong></div>
+                <div class="bar-row__track" aria-hidden="true"><span class="bar-row__fill" style="--v:36%"></span></div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-row__head"><span class="bar-row__label">Известное имя студии</span><strong class="bar-row__value">12%</strong></div>
+                <div class="bar-row__track" aria-hidden="true"><span class="bar-row__fill" style="--v:12%"></span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="insights">
+            <span class="insights__title">Что это значит на практике</span>
+            <div class="insight">
+              <span class="insight__num">01</span>
+              <h3>Портфолио важнее громкого имени</h3>
+              <p>«Известное имя студии» оказалось последним в списке. Клиенту нужно увидеть похожую задачу и понять, что вы её уже решали.</p>
+            </div>
+            <div class="insight">
+              <span class="insight__num">02</span>
+              <h3>Цена без вилки – красный флаг</h3>
+              <p>Почти для трёх из четырёх важна прозрачная смета. «Стоимость обсудим после брифа» звучит как риск, даже если так оно и есть.</p>
+            </div>
+            <div class="insight">
+              <span class="insight__num">03</span>
+              <h3>Малому бизнесу нужен человек</h3>
+              <p>Личный контакт с исполнителем важнее, чем отдел продаж и красивые презентации. Поэтому процесс строится вокруг одного руководителя проекта.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Методология ============ -->
+    <section class="section section--dark" id="metodologiya" aria-labelledby="method-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="method-title">Как мы считаем и чего эти цифры не значат</h2>
+          <div class="section-head__aside">
+            <p>Настоящей статистики у вымышленной студии нет – и мы не прячем это в сносках. Вот как устроены демо-опросы и почему на них можно смотреть только как на пример подхода.</p>
+          </div>
+        </div>
+        <div class="method-grid">
+          <div class="method-item">
+            <span class="method-item__num">01</span>
+            <h3>Кого спрашивали</h3>
+            <p>Владельцев и руководителей малого бизнеса из городов-миллионников: услуги, розница, производство. В демо-версии – 120 и 240 респондентов.</p>
+          </div>
+          <div class="method-item">
+            <span class="method-item__num">02</span>
+            <h3>Как</h3>
+            <p>Короткая онлайн-анкета из 6 вопросов с вариантами ответа. Полевой этап – две недели, приглашения через почту и мессенджеры.</p>
+          </div>
+          <div class="method-item">
+            <span class="method-item__num">03</span>
+            <h3>Чего не утверждаем</h3>
+            <p>Это не репрезентативная выборка и не прогноз рынка. Проценты показывают отношение внутри вымышленной группы, а не по всей стране.</p>
+          </div>
+          <div class="method-item">
+            <span class="method-item__num">04</span>
+            <h3>Зачем это студии</h3>
+            <p>Чтобы проверять гипотезы о клиенте до запуска рекламы и не спорить о «вкусах». Исследование – часть стратегии, а не украшение блога.</p>
+          </div>
+        </div>
+        <div class="method-note">
+          <strong>Дисклеймер</strong>
+          <p>Все исследования на этом сайте – демонстрационные. Компании, респонденты, выборки, проценты и погрешности вымышлены для портфолио. Их нельзя использовать как рыночную статистику или источник для решений.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band__inner">
+          <div>
+            <h2 id="cta-title">Нужны цифры по вашему рынку?</h2>
+            <p>Перед запуском рекламы или нового сайта мы проверяем спрос и конкурентов. Расскажите о задаче – предложим формат.</p>
+          </div>
+          <div class="cta-band__actions">
+            <a class="btn btn--primary btn--lg" href="contacts.html#lead">Обсудить проект</a>
+            <button class="cta-band__email" type="button" data-copy="hello@sloy.example" data-copy-toast="Скопировано: hello@sloy.example (демо-адрес)">hello@sloy.example</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand brand--light" href="index.html" aria-label="Слой – на главную">
+            <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+              <rect width="32" height="32" fill="#101113" stroke="#F3F3EF" stroke-opacity=".3"/>
+              <path d="M6 12.5 16 7l10 5.5L16 18 6 12.5Z" fill="#FF4A1C"/>
+              <path d="m6 17.5 10 5.5 10-5.5" fill="none" stroke="#F3F3EF" stroke-width="2.4" stroke-linejoin="round"/>
+              <path d="m6 22.5 10 5.5 10-5.5" fill="none" stroke="#F3F3EF" stroke-width="2.4" stroke-linejoin="round" opacity=".55"/>
+            </svg>
+            <span class="brand__name">Слой</span>
+            <span class="brand__tag">демо</span>
+          </a>
+          <p>Студия сайтов и продвижения. Собираем сайт слоями – от смысла и кода до SEO, GEO и ботов.</p>
+        </div>
+        <nav class="footer__cols" aria-label="Подвал">
+          <div>
+            <h2>Разделы</h2>
+            <ul>
+              <li><a href="services.html">Услуги</a></li>
+              <li><a href="cases.html">Кейсы</a></li>
+              <li><a href="blog/index.html">Блог</a></li>
+              <li><a href="research.html">Исследования</a></li>
+              <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Услуги</h2>
+            <ul>
+              <li><a href="services.html#razrabotka">Разработка сайтов</a></li>
+              <li><a href="services.html#seo">SEO</a></li>
+              <li><a href="services.html#geo">GEO в ИИ-поиске</a></li>
+              <li><a href="services.html#analitika">Аналитика</a></li>
+              <li><a href="services.html#boty">Боты в мессенджерах</a></li>
+            </ul>
+          </div>
+          <div class="footer__col--wide">
+            <h2>Связь</h2>
+            <ul>
+              <li><button class="footer__copy" type="button" data-copy="hello@sloy.example" data-copy-toast="Скопировано: hello@sloy.example (демо-адрес)">hello@sloy.example</button></li>
+              <li><button class="footer__copy" type="button" data-demo-toast="Демо-режим: мессенджер вымышленный, написать по нему нельзя.">Telegram: @sloy_studio</button></li>
+              <li class="footer__muted">Пн–Пт, 10:00–19:00 МСК</li>
+              <li class="footer__muted">Работаем по всей России</li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> «Слой». Демо-концепт для портфолио.</p>
+        <p>Студия, клиенты, отзывы, цены и цифры вымышлены. Сайт не является публичной офертой, ничего не отправляет и не собирает.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

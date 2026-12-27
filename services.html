@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Услуги и цены – Слой · демо-концепт</title>
+  <meta name="description" content="Восемь направлений студии «Слой»: разработка сайтов, SEO, GEO-продвижение в ИИ-поиске, аналитика, контент, поддержка и боты. Демо-цены и калькулятор сметы.">
+  <meta name="theme-color" content="#F3F3EF">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/tektur-cyrillic-400-900.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/golos-text-cyrillic-400-900.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/services.css">
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/services.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <div class="demo-bar" role="note">
+    <div class="container demo-bar__inner">
+      <span class="demo-bar__dot" aria-hidden="true"></span>
+      <p><strong>Демо-концепт.</strong> «Слой» – вымышленная студия. Услуги, цены, кейсы и цифры придуманы для портфолио, формы ничего не отправляют.</p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Слой – на главную">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" fill="#101113"/>
+          <path d="M6 12.5 16 7l10 5.5L16 18 6 12.5Z" fill="#FF4A1C"/>
+          <path d="m6 17.5 10 5.5 10-5.5" fill="none" stroke="#F3F3EF" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="m6 22.5 10 5.5 10-5.5" fill="none" stroke="#F3F3EF" stroke-width="2.4" stroke-linejoin="round" opacity=".55"/>
+        </svg>
+        <span class="brand__name">Слой</span>
+        <span class="brand__tag">демо</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <ul class="nav__list" id="site-menu">
+          <li class="nav__item"><a class="nav__link" href="services.html" aria-current="page">Услуги</a></li>
+          <li class="nav__item"><a class="nav__link" href="cases.html">Кейсы</a></li>
+          <li class="nav__item"><a class="nav__link" href="blog/index.html">Блог</a></li>
+          <li class="nav__item"><a class="nav__link" href="research.html">Исследования</a></li>
+          <li class="nav__item"><a class="nav__link" href="contacts.html">Контакты</a></li>
+          <li class="nav__item nav__mobile-only">
+            <a class="btn btn--primary btn--block" href="contacts.html#lead">Обсудить проект</a>
+            <p class="nav__mobile-note">Пн–Пт, 10:00–19:00 МСК<br>hello@sloy.example</p>
+          </li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--primary btn--sm header__cta" href="contacts.html#lead">Обсудить проект</a>
+        <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ Шапка страницы ============ -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="crumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a>
+          <span class="crumbs__sep" aria-hidden="true">/</span>
+          <span aria-current="page">Услуги</span>
+        </nav>
+        <span class="kicker">Услуги и цены</span>
+        <h1 class="page-hero__title" id="page-title" style="margin-top:16px;">Восемь слоёв – от идеи до заявок</h1>
+        <p class="page-hero__lead">Можно взять весь путь или один слой: сделать сайт, настроить аналитику, вывести страницы в поиск, подготовить их к ответам ИИ-ассистентов, заказать тексты или бота. Ниже – что входит, сколько занимает и сколько стоит.</p>
+        <p class="page-hero__note">Цены и сроки – демонстрационные, для портфолио. Не оферта. Точную вилку называем после брифа.</p>
+      </div>
+    </section>
+
+    <!-- ============ Подменю ============ -->
+    <nav class="subnav" aria-label="Разделы страницы услуг">
+      <div class="container subnav__inner">
+        <span class="subnav__label">На странице</span>
+        <ul class="subnav__list">
+          <li><a class="subnav__link" href="#sites">Сайт и разработка</a></li>
+          <li><a class="subnav__link" href="#promo">Продвижение</a></li>
+          <li><a class="subnav__link" href="#content">Контент и боты</a></li>
+          <li><a class="subnav__link" href="#formats">Форматы сайтов</a></li>
+        </ul>
+        <a class="subnav__link subnav__link--accent" href="#smeta">Смета за 30 секунд</a>
+      </div>
+    </nav>
+
+    <!-- ============ Обзор ============ -->
+    <section class="section section--tight" aria-labelledby="overview-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="overview-title">Все направления на одном листе</h2>
+          <div class="section-head__aside">
+            <p>Нажмите на направление, чтобы перейти к подробностям: состав работ, срок, цена и что получите на выходе.</p>
+          </div>
+        </div>
+        <div class="overview">
+          <a class="overview__item" href="#razrabotka"><span class="overview__num">01</span><span class="overview__name">Разработка сайтов</span><span class="overview__price">от 90 000 ₽ · 2–8 нед.</span></a>
+          <a class="overview__item" href="#na-zakaz"><span class="overview__num">02</span><span class="overview__name">Разработка на заказ</span><span class="overview__price">от 150 000 ₽ · от 3 нед.</span></a>
+          <a class="overview__item" href="#tehpodderzhka"><span class="overview__num">03</span><span class="overview__name">Техподдержка</span><span class="overview__price">от 12 000 ₽ / мес</span></a>
+          <a class="overview__item" href="#seo"><span class="overview__num">04</span><span class="overview__name">SEO</span><span class="overview__price">от 35 000 ₽ / мес</span></a>
+          <a class="overview__item" href="#geo"><span class="overview__num">05</span><span class="overview__name">GEO в ИИ-поиске</span><span class="overview__price">от 45 000 ₽ / мес</span></a>
+          <a class="overview__item" href="#analitika"><span class="overview__num">06</span><span class="overview__name">Внедрение аналитики</span><span class="overview__price">от 20 000 ₽ · 3–5 дней</span></a>
+          <a class="overview__item" href="#kontent"><span class="overview__num">07</span><span class="overview__name">Контент</span><span class="overview__price">от 4 000 ₽ за текст</span></a>
+          <a class="overview__item" href="#boty"><span class="overview__num">08</span><span class="overview__name">Боты в мессенджерах</span><span class="overview__price">от 60 000 ₽ · 1–3 нед.</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Группа 1: Сайт и разработка ============ -->
+    <section class="section" id="sites" style="padding-top: 12px;" aria-labelledby="sites-title">
+      <div class="container">
+        <div class="svc-group">
+          <div class="svc-group__head">
+            <span class="svc-group__index">Группа 01</span>
+            <h2 id="sites-title">Сайт и разработка</h2>
+            <p class="svc-group__note">Проектируем, собираем и запускаем. Если сайт уже есть – подключаемся на этапе доработок или поддержки.</p>
+          </div>
+
+          <!-- 01 -->
+          <article class="svc" id="razrabotka" aria-labelledby="svc-razrabotka">
+            <div class="svc__side" aria-hidden="true">
+              <span class="svc__num">01</span>
+              <span class="svc__rule"></span>
+              <span class="svc__mark"></span>
+            </div>
+            <div class="svc__main">
+              <div class="svc__head">
+                <h3 class="svc__title" id="svc-razrabotka">Разработка сайтов</h3>
+                <p class="svc__lead">Лендинг, многостраничный сайт, каталог или магазин. Начинаем со смыслов и структуры, заканчиваем запуском на вашем домене.</p>
+              </div>
+              <div class="svc__grid">
+                <div>
+                  <span class="svc__block-title">Что входит</span>
+                  <ul class="check-list svc__checks">
+                    <li>Бриф и разбор конкурентов</li>
+                    <li>Структура и прототип</li>
+                    <li>Дизайн для ПК и телефона</li>
+                    <li>Чистая вёрстка без конструкторов</li>
+                    <li>Формы заявок и сценарии обратной связи</li>
+                    <li>Подключение домена и SSL-сертификата</li>
+                  </ul>
+                </div>
+                <div class="svc__result">
+                  <span class="svc__block-title">Что получите</span>
+                  <p><strong>Работающий сайт на вашем хостинге и домене.</strong> Передаём доступы, исходники и короткую инструкцию, как вносить правки.</p>
+                </div>
+              </div>
+              <div class="svc__foot">
+                <dl class="svc__terms">
+                  <div class="svc__term"><dt>Стоимость</dt><dd>от 90 000 ₽</dd></div>
+                  <div class="svc__term"><dt>Срок</dt><dd>2–8 недель</dd></div>
+                </dl>
+                <div class="svc__actions">
+                  <div class="svc__tags"><span class="tag">Лендинг</span><span class="tag">Каталог</span><span class="tag">Магазин</span></div>
+                  <a class="btn btn--outline btn--sm" href="contacts.html?service=landing#lead">Обсудить задачу</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 -->
+          <article class="svc" id="na-zakaz" aria-labelledby="svc-na-zakaz">
+            <div class="svc__side" aria-hidden="true">
+              <span class="svc__num">02</span>
+              <span class="svc__rule"></span>
+              <span class="svc__mark"></span>
+            </div>
+            <div class="svc__main">
+              <div class="svc__head">
+                <h3 class="svc__title" id="svc-na-zakaz">Разработка на заказ</h3>
+                <p class="svc__lead">Когда готовых блоков мало: интеграции с CRM, оплатой, доставкой и складом, личные кабинеты, нестандартные калькуляторы и сервисы.</p>
+              </div>
+              <div class="svc__grid">
+                <div>
+                  <span class="svc__block-title">Что входит</span>
+                  <ul class="check-list svc__checks">
+                    <li>Разбор процесса и постановка задачи</li>
+                    <li>Прототип нестандартных сценариев</li>
+                    <li>Интеграции с CRM, оплатой, доставкой</li>
+                    <li>Калькуляторы и личные кабинеты</li>
+                    <li>Перенос данных и настройка связей</li>
+                    <li>Тестирование сценариев до запуска</li>
+                  </ul>
+                </div>
+                <div class="svc__result">
+                  <span class="svc__block-title">Что получите</span>
+                  <p><strong>Сайт, который делает нужную работу,</strong> а не просто показывает страницы. Интеграции документируем, чтобы вы не остались в зависимости от одного исполнителя.</p>
+                </div>
+              </div>
+              <div class="svc__foot">
+                <dl class="svc__terms">
+                  <div class="svc__term"><dt>Стоимость</dt><dd>от 150 000 ₽</dd></div>
+                  <div class="svc__term"><dt>Срок</dt><dd>от 3 недель</dd></div>
+                </dl>
+                <div class="svc__actions">
+                  <div class="svc__tags"><span class="tag">CRM</span><span class="tag">Оплата</span><span class="tag">API</span></div>
+                  <a class="btn btn--outline btn--sm" href="contacts.html#lead">Обсудить задачу</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 -->
+          <article class="svc" id="tehpodderzhka" aria-labelledby="svc-tehpodderzhka">
+            <div class="svc__side" aria-hidden="true">
+              <span class="svc__num">03</span>
+              <span class="svc__rule"></span>
+              <span class="svc__mark"></span>
+            </div>
+            <div class="svc__main">
+              <div class="svc__head">
+                <h3 class="svc__title" id="svc-tehpodderzhka">Техподдержка</h3>
+                <p class="svc__lead">Сайт остаётся живым после запуска: правки контента, обновления, резервные копии и присмотр за доступностью. Без «заявка принята, ждите».</p>
+              </div>
+              <div class="svc__grid">
+                <div>
+                  <span class="svc__block-title">Что входит</span>
+                  <ul class="check-list svc__checks">
+                    <li>Правки текстов, цен и картинок</li>
+                    <li>Обновления и резервные копии</li>
+                    <li>Контроль доступности сайта</li>
+                    <li>Мелкие доработки по часам</li>
+                    <li>Ответ в течение рабочего дня</li>
+                    <li>Короткий отчёт о работах за месяц</li>
+                  </ul>
+                </div>
+                <div class="svc__result">
+                  <span class="svc__block-title">Что получите</span>
+                  <p><strong>Предсказуемый присмотр.</strong> Не нужно искать человека из-за одной замены цены или «упавшего» сертификата. Объём работ фиксируем в начале месяца.</p>
+                </div>
+              </div>
+              <div class="svc__foot">
+                <dl class="svc__terms">
+                  <div class="svc__term"><dt>Стоимость</dt><dd>от 12 000 ₽ / мес</dd></div>
+                  <div class="svc__term"><dt>Срок</dt><dd>помесячно, после запуска</dd></div>
+                </dl>
+                <div class="svc__actions">
+                  <div class="svc__tags"><span class="tag">Правки</span><span class="tag">Бэкапы</span><span class="tag">Мониторинг</span></div>
+                  <a class="btn btn--outline btn--sm" href="contacts.html?service=support#lead">Обсудить задачу</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Группа 2: Продвижение ============ -->
+    <section class="section section--white" id="promo" aria-labelledby="promo-title">
+      <div class="container">
+        <div class="svc-group">
+          <div class="svc-group__head">
+            <span class="svc-group__index">Группа 02</span>
+            <h2 id="promo-title">Продвижение</h2>
+            <p class="svc-group__note">Чтобы сайт находили в обычном поиске и в ответах ИИ-ассистентов – и чтобы было видно, откуда пришли заявки.</p>
+          </div>
+
+          <!-- 04 -->
+          <article class="svc" id="seo" aria-labelledby="svc-seo">
+            <div class="svc__side" aria-hidden="true">
+              <span class="svc__num">04</span>
+              <span class="svc__rule"></span>
+              <span class="svc__mark"></span>
+            </div>
+            <div class="svc__main">
+              <div class="svc__head">
+                <h3 class="svc__title" id="svc-seo">SEO</h3>
+                <p class="svc__lead">Техническая оптимизация, семантика, структура и контент. Без обещаний «топ-1 за неделю» и отчётов ради отчётов.</p>
+              </div>
+              <div class="svc__grid">
+                <div>
+                  <span class="svc__block-title">Что входит</span>
+                  <ul class="check-list svc__checks">
+                    <li>Аудит сайта и конкурентов</li>
+                    <li>Семантическое ядро и кластеры</li>
+                    <li>Технические правки и скорость</li>
+                    <li>Заголовки, метатеги, перелинковка</li>
+                    <li>Контент-план и ТЗ на тексты</li>
+                    <li>Отчёт по позициям и заявкам</li>
+                  </ul>
+                </div>
+                <div class="svc__result">
+                  <span class="svc__block-title">Что получите</span>
+                  <p><strong>Страницы, которые отвечают на запросы клиентов.</strong> Первые сдвиги обычно видны через 3–4 месяца – срок зависит от конкуренции и состояния сайта. Если сайт не готов к продвижению, скажем сразу.</p>
+                </div>
+              </div>
+              <div class="svc__foot">
+                <dl class="svc__terms">
+                  <div class="svc__term"><dt>Стоимость</dt><dd>от 35 000 ₽ / мес</dd></div>
+                  <div class="svc__term"><dt>Первые результаты</dt><dd>через 3–4 месяца</dd></div>
+                </dl>
+                <div class="svc__actions">
+                  <div class="svc__tags"><span class="tag">Аудит</span><span class="tag">Семантика</span><span class="tag">Контент</span></div>
+                  <a class="btn btn--outline btn--sm" href="contacts.html?service=seo#lead">Обсудить задачу</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05 -->
+          <article class="svc" id="geo" aria-labelledby="svc-geo">
+            <div class="svc__side" aria-hidden="true">
+              <span class="svc__num">05</span>
+              <span class="svc__rule"></span>
+              <span class="svc__mark"></span>
+            </div>
+            <div class="svc__main">
+              <div class="svc__head">
+                <h3 class="svc__title" id="svc-geo">GEO-продвижение в генеративном поиске</h3>
+                <p class="svc__lead">Готовим сайт к тому, чтобы ИИ-ассистенты понимали, чем вы занимаетесь, и называли вас в ответах. Это не «волшебная кнопка», а работа с фактами, структурой и репутацией.</p>
+              </div>
+              <div class="svc__grid">
+                <div>
+                  <span class="svc__block-title">Что входит</span>
+                  <ul class="check-list svc__checks">
+                    <li>Аудит видимости в ИИ-ответах</li>
+                    <li>Карта фактов о компании и услугах</li>
+                    <li>Структура страниц и микроразметка</li>
+                    <li>Экспертные ответы на частые вопросы</li>
+                    <li>Согласованность данных на внешних площадках</li>
+                    <li>Отслеживание упоминаний и источников</li>
+                  </ul>
+                </div>
+                <div class="svc__result">
+                  <span class="svc__block-title">Что получите</span>
+                  <p><strong>Понятный профиль бизнеса для ИИ-поиска.</strong> GEO не заменяет классическое SEO: ассистенты чаще опираются на сильные страницы, которые уже хорошо отвечают на вопросы. Видимость обычно растёт через 1–2 месяца.</p>
+                </div>
+              </div>
+              <div class="svc__foot">
+                <dl class="svc__terms">
+                  <div class="svc__term"><dt>Стоимость</dt><dd>от 45 000 ₽ / мес</dd></div>
+                  <div class="svc__term"><dt>Первые результаты</dt><dd>через 1–2 месяца</dd></div>
+                </dl>
+                <div class="svc__actions">
+                  <div class="svc__tags"><span class="tag">ИИ-поиск</span><span class="tag">Факты</span><span class="tag">Разметка</span></div>
+                  <a class="btn btn--outline btn--sm" href="contacts.html?service=geo#lead">Обсудить задачу</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 06 -->
+          <article class="svc" id="analitika" aria-labelledby="svc-analitika">
+            <div class="svc__side" aria-hidden="true">
+              <span class="svc__num">06</span>
+              <span class="svc__rule"></span>
+              <span class="svc__mark"></span>
+            </div>
+            <div class="svc__main">
+              <div class="svc__head">
+                <h3 class="svc__title" id="svc-analitika">Внедрение аналитики</h3>
+                <p class="svc__lead">Цели, события, UTM-разметка и понятный дашборд, по которому видно, откуда приходят заявки и что происходит на сайте.</p>
+              </div>
+              <div class="svc__grid">
+                <div>
+                  <span class="svc__block-title">Что входит</span>
+                  <ul class="check-list svc__checks">
+                    <li>Аудит текущих счётчиков</li>
+                    <li>Карта целей и событий</li>
+                    <li>Установка и проверка аналитики</li>
+                    <li>UTM-шаблоны для рекламы и рассылок</li>
+                    <li>Дашборд по заявкам и источникам</li>
+                    <li>Короткое обучение по чтению цифр</li>
+                  </ul>
+                </div>
+                <div class="svc__result">
+                  <span class="svc__block-title">Что получите</span>
+                  <p><strong>Одну понятную картину вместо трёх запутанных отчётов.</strong> Будет видно, какие каналы дают заявки, а какие только съедают бюджет.</p>
+                </div>
+              </div>
+              <div class="svc__foot">
+                <dl class="svc__terms">
+                  <div class="svc__term"><dt>Стоимость</dt><dd>от 20 000 ₽</dd></div>
+                  <div class="svc__term"><dt>Срок</dt><dd>3–5 дней</dd></div>
+                </dl>
+                <div class="svc__actions">
+                  <div class="svc__tags"><span class="tag">Цели</span><span class="tag">События</span><span class="tag">Дашборд</span></div>
+                  <a class="btn btn--outline btn--sm" href="contacts.html?service=analytics#lead">Обсудить задачу</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Группа 3: Контент и боты ============ -->
+    <section class="section" id="content" aria-labelledby="content-title">
+      <div class="container">
+        <div class="svc-group">
+          <div class="svc-group__head">
+            <span class="svc-group__index">Группа 03</span>
+            <h2 id="content-title">Контент и боты</h2>
+            <p class="svc-group__note">Смыслы, которые объясняют, и помощники, которые снимают с менеджеров рутину.</p>
+          </div>
+
+          <!-- 07 -->
+          <article class="svc" id="kontent" aria-labelledby="svc-kontent">
+            <div class="svc__side" aria-hidden="true">
+              <span class="svc__num">07</span>
+              <span class="svc__rule"></span>
+              <span class="svc__mark"></span>
+            </div>
+            <div class="svc__main">
+              <div class="svc__head">
+                <h3 class="svc__title" id="svc-kontent">Контент</h3>
+                <p class="svc__lead">Тексты для страниц, кейсы, статьи и карточки товаров. Пишем по-человечески: без канцелярита, штампов и «уникальных предложений на рынке».</p>
+              </div>
+              <div class="svc__grid">
+                <div>
+                  <span class="svc__block-title">Что входит</span>
+                  <ul class="check-list svc__checks">
+                    <li>Тексты для страниц услуг</li>
+                    <li>Кейсы по схеме «задача – решение – результат»</li>
+                    <li>Статьи для блога и ответы на вопросы</li>
+                    <li>Карточки товаров и услуг</li>
+                    <li>Заголовки и структура под поиск</li>
+                    <li>Редактура и вычитка</li>
+                  </ul>
+                </div>
+                <div class="svc__result">
+                  <span class="svc__block-title">Что получите</span>
+                  <p><strong>Готовые тексты, которые можно ставить на сайт.</strong> Каждый – с заголовками, логикой и призывом к действию. Без скрытых доплат за «ещё одну правку запятой».</p>
+                </div>
+              </div>
+              <div class="svc__foot">
+                <dl class="svc__terms">
+                  <div class="svc__term"><dt>Стоимость</dt><dd>от 4 000 ₽ за текст</dd></div>
+                  <div class="svc__term"><dt>Срок</dt><dd>от 2 дней</dd></div>
+                </dl>
+                <div class="svc__actions">
+                  <div class="svc__tags"><span class="tag">Тексты</span><span class="tag">Кейсы</span><span class="tag">Статьи</span></div>
+                  <a class="btn btn--outline btn--sm" href="contacts.html?service=content#lead">Обсудить задачу</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 08 -->
+          <article class="svc" id="boty" aria-labelledby="svc-boty">
+            <div class="svc__side" aria-hidden="true">
+              <span class="svc__num">08</span>
+              <span class="svc__rule"></span>
+              <span class="svc__mark"></span>
+            </div>
+            <div class="svc__main">
+              <div class="svc__head">
+                <h3 class="svc__title" id="svc-boty">Создание ботов в мессенджерах</h3>
+                <p class="svc__lead">Telegram, MAX и WhatsApp: бот принимает заявки, отвечает на частые вопросы, записывает на услугу и передаёт менеджеру готовый контакт.</p>
+              </div>
+              <div class="svc__grid">
+                <div>
+                  <span class="svc__block-title">Что входит</span>
+                  <ul class="check-list svc__checks">
+                    <li>Сценарий диалога и структура заявки</li>
+                    <li>Ответы на частые вопросы</li>
+                    <li>Запись или подбор услуги</li>
+                    <li>Передача заявки менеджеру или в CRM</li>
+                    <li>Подключение к сайту и рекламе</li>
+                    <li>Инструкция и обучение по работе</li>
+                  </ul>
+                </div>
+                <div class="svc__result">
+                  <span class="svc__block-title">Что получите</span>
+                  <p><strong>Бота, который не заменяет менеджера, а снимает с него рутину.</strong> Клиент получает ответ сразу, а вы – заявку с уже собранными вводными. Сложные вопросы переводим на человека.</p>
+                </div>
+              </div>
+              <div class="svc__foot">
+                <dl class="svc__terms">
+                  <div class="svc__term"><dt>Стоимость</dt><dd>от 60 000 ₽</dd></div>
+                  <div class="svc__term"><dt>Срок</dt><dd>1–3 недели</dd></div>
+                </dl>
+                <div class="svc__actions">
+                  <div class="svc__tags"><span class="tag">Telegram</span><span class="tag">MAX</span><span class="tag">WhatsApp</span></div>
+                  <a class="btn btn--outline btn--sm" href="contacts.html?service=bot#lead">Обсудить задачу</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Таблица форматов ============ -->
+    <section class="section section--white" id="formats" aria-labelledby="formats-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="formats-title">Какой формат сайта вам нужен</h2>
+          <div class="section-head__aside">
+            <p>Четыре базовых формата – от одностраничника до магазина. Если не уверены, какой подходит, начните со сметы ниже или напишите нам.</p>
+            <a class="link-arrow" href="contacts.html#lead">Помочь с выбором</a>
+          </div>
+        </div>
+
+        <div class="formats-wrap">
+          <div class="formats-scroll" role="region" aria-label="Таблица форматов сайта" tabindex="0">
+            <table class="formats">
+              <thead>
+                <tr>
+                  <th scope="col">Формат</th>
+                  <th scope="col">Когда подходит</th>
+                  <th scope="col">Стоимость</th>
+                  <th scope="col">Срок</th>
+                  <th scope="col">Что внутри</th>
+                  <th scope="col"><span class="sr-only">Действие</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="formats__name"><span class="formats__num">01</span><span class="formats__title">Лендинг</span></div>
+                  </td>
+                  <td><span class="formats__sub">Одна страница под конкретную услугу, акцию или запуск.</span></td>
+                  <td class="formats__price">от 90 000 ₽<small>базовая</small></td>
+                  <td class="formats__term">2–4 нед.<small>без допов</small></td>
+                  <td class="formats__feats"><span>Структура и прототип</span><span>Дизайн и адаптив</span><span>Форма заявки</span><span>Базовые метатеги</span></td>
+                  <td class="formats__go"><a href="#smeta" data-pick-format="landing">Собрать смету</a></td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="formats__name"><span class="formats__num">02</span><span class="formats__title">Многостраничный сайт</span></div>
+                  </td>
+                  <td><span class="formats__sub">Услуги, о компании, кейсы, контакты – полноценная витрина бизнеса.</span></td>
+                  <td class="formats__price">от 190 000 ₽<small>базовая</small></td>
+                  <td class="formats__term">4–6 нед.<small>без допов</small></td>
+                  <td class="formats__feats"><span>5–10 страниц</span><span>Единая структура</span><span>База под SEO</span><span>Формы и аналитика</span></td>
+                  <td class="formats__go"><a href="#smeta" data-pick-format="multipage">Собрать смету</a></td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="formats__name"><span class="formats__num">03</span><span class="formats__title">Сайт-каталог</span></div>
+                  </td>
+                  <td><span class="formats__sub">Товары или услуги с категориями, фильтрами и карточками.</span></td>
+                  <td class="formats__price">от 290 000 ₽<small>базовая</small></td>
+                  <td class="formats__term">6–8 нед.<small>без допов</small></td>
+                  <td class="formats__feats"><span>Категории и фильтры</span><span>Карточки с ценами</span><span>Заявка из карточки</span><span>Подготовка под SEO</span></td>
+                  <td class="formats__go"><a href="#smeta" data-pick-format="catalog">Собрать смету</a></td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="formats__name"><span class="formats__num">04</span><span class="formats__title">Интернет-магазин</span></div>
+                  </td>
+                  <td><span class="formats__sub">Каталог с корзиной, оплатой, доставкой и личным кабинетом.</span></td>
+                  <td class="formats__price">от 420 000 ₽<small>базовая</small></td>
+                  <td class="formats__term">8–12 нед.<small>без допов</small></td>
+                  <td class="formats__feats"><span>Корзина и оформление</span><span>Оплата и доставка</span><span>Интеграция с CRM</span><span>Личный кабинет по задаче</span></td>
+                  <td class="formats__go"><a href="#smeta" data-pick-format="shop">Собрать смету</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="formats-scroll-hint" aria-hidden="true">Таблицу можно листать вбок →</p>
+        </div>
+        <p class="formats-note">Цены и сроки в таблице – демонстрационные и указаны для базовой комплектации. Итоговая смета зависит от числа страниц, интеграций, контента и срочности.</p>
+      </div>
+    </section>
+
+    <!-- ============ Калькулятор сметы ============ -->
+    <section class="section section--dark" id="smeta" aria-labelledby="smeta-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="smeta-title">Смета за 30 секунд</h2>
+          <div class="section-head__aside">
+            <p>Соберите ориентир: формат сайта и дополнительные слои. Калькулятор посчитает вилку и срок, а готовую смету можно перенести в заявку одним нажатием.</p>
+          </div>
+        </div>
+
+        <div class="smeta-wrap" data-smeta>
+          <div class="smeta">
+            <form class="smeta__form" data-smeta-form novalidate>
+              <fieldset class="smeta__step">
+                <legend class="smeta__legend"><span>01</span> Формат сайта <small>выберите основу</small></legend>
+                <div class="format-options">
+                  <label class="format-option">
+                    <input type="radio" name="format" value="landing" checked>
+                    <span class="format-option__box">
+                      <span class="format-option__radio" aria-hidden="true"></span>
+                      <span class="format-option__name">Лендинг</span>
+                      <span class="format-option__price">от 90 000 ₽</span>
+                      <span class="format-option__meta">2 недели · одна страница</span>
+                    </span>
+                  </label>
+                  <label class="format-option">
+                    <input type="radio" name="format" value="multipage">
+                    <span class="format-option__box">
+                      <span class="format-option__radio" aria-hidden="true"></span>
+                      <span class="format-option__name">Многостраничный сайт</span>
+                      <span class="format-option__price">от 190 000 ₽</span>
+                      <span class="format-option__meta">4 недели · 5–10 страниц</span>
+                    </span>
+                  </label>
+                  <label class="format-option">
+                    <input type="radio" name="format" value="catalog">
+                    <span class="format-option__box">
+                      <span class="format-option__radio" aria-hidden="true"></span>
+                      <span class="format-option__name">Сайт-каталог</span>
+                      <span class="format-option__price">от 290 000 ₽</span>
+                      <span class="format-option__meta">6 недель · категории и фильтры</span>
+                    </span>
+                  </label>
+                  <label class="format-option">
+                    <input type="radio" name="format" value="shop">
+                    <span class="format-option__box">
+                      <span class="format-option__radio" aria-hidden="true"></span>
+                      <span class="format-option__name">Интернет-магазин</span>
+                      <span class="format-option__price">от 420 000 ₽</span>
+                      <span class="format-option__meta">8 недель · корзина и оплата</span>
+                    </span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <fieldset class="smeta__step">
+                <legend class="smeta__legend"><span>02</span> Дополнительные слои <small>можно несколько</small></legend>
+                <div class="addon-options">
+                  <label class="addon-option">
+                    <input type="checkbox" name="addons" value="texts">
+                    <span class="addon-option__box">
+                      <span class="addon-option__check" aria-hidden="true"></span>
+                      <span class="addon-option__name">Тексты для страниц</span>
+                      <span class="addon-option__price">+18 000 ₽</span>
+                      <span class="addon-option__meta">смыслы и структура текста</span>
+                    </span>
+                  </label>
+                  <label class="addon-option">
+                    <input type="checkbox" name="addons" value="seo">
+                    <span class="addon-option__box">
+                      <span class="addon-option__check" aria-hidden="true"></span>
+                      <span class="addon-option__name">SEO-подготовка</span>
+                      <span class="addon-option__price">+25 000 ₽</span>
+                      <span class="addon-option__meta">база под поиск</span>
+                    </span>
+                  </label>
+                  <label class="addon-option">
+                    <input type="checkbox" name="addons" value="geo">
+                    <span class="addon-option__box">
+                      <span class="addon-option__check" aria-hidden="true"></span>
+                      <span class="addon-option__name">Подготовка к GEO</span>
+                      <span class="addon-option__price">+30 000 ₽</span>
+                      <span class="addon-option__meta">факты, ответы и разметка</span>
+                    </span>
+                  </label>
+                  <label class="addon-option">
+                    <input type="checkbox" name="addons" value="analytics">
+                    <span class="addon-option__box">
+                      <span class="addon-option__check" aria-hidden="true"></span>
+                      <span class="addon-option__name">Аналитика и цели</span>
+                      <span class="addon-option__price">+20 000 ₽</span>
+                      <span class="addon-option__meta">цели, события, дашборд</span>
+                    </span>
+                  </label>
+                  <label class="addon-option">
+                    <input type="checkbox" name="addons" value="bot">
+                    <span class="addon-option__box">
+                      <span class="addon-option__check" aria-hidden="true"></span>
+                      <span class="addon-option__name">Бот в мессенджере</span>
+                      <span class="addon-option__price">+60 000 ₽</span>
+                      <span class="addon-option__meta">сценарий и приём заявок</span>
+                    </span>
+                  </label>
+                  <label class="addon-option">
+                    <input type="checkbox" name="addons" value="crm">
+                    <span class="addon-option__box">
+                      <span class="addon-option__check" aria-hidden="true"></span>
+                      <span class="addon-option__name">Интеграция с CRM</span>
+                      <span class="addon-option__price">+45 000 ₽</span>
+                      <span class="addon-option__meta">заявки сразу в воронку</span>
+                    </span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <button class="smeta__reset" type="button" data-smeta-reset>Сбросить выбор</button>
+            </form>
+
+            <aside class="smeta__aside" aria-label="Итог сметы">
+              <span class="smeta__eyebrow">Ориентир по смете</span>
+              <strong class="smeta__total" data-smeta-total aria-live="polite">90 000 ₽</strong>
+              <p class="smeta__weeks" data-smeta-weeks>Срок – от 2 недель</p>
+              <ul class="smeta__breakdown" data-smeta-breakdown></ul>
+
+              <div class="smeta__actions">
+                <a class="btn btn--accent btn--lg btn--block" href="contacts.html?service=landing&amp;total=90000&amp;weeks=2#lead" data-smeta-cta>Перенести смету в заявку</a>
+                <a class="btn btn--outline btn--block" href="#formats">Сравнить форматы</a>
+              </div>
+              <p class="smeta__note">Это ориентир, а не оферта: цифры демонстрационные. Точную смету пришлём после брифа и уточнения деталей.</p>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ по услугам ============ -->
+    <section class="section" id="faq-services" aria-labelledby="faq-services-title">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="faq-layout__intro">
+            <h2 id="faq-services-title">Вопросы об услугах</h2>
+            <p>Коротко о том, как мы работаем с задачами, сроками и оплатой. Если ответа нет – напишите, ответим в рабочий день.</p>
+            <a class="link-arrow" href="contacts.html#lead">Задать вопрос</a>
+          </div>
+          <div class="faq-list">
+            <details class="faq-item" name="faq-services" open>
+              <summary>Можно заказать только одну услугу, а не весь комплекс?</summary>
+              <div class="faq-item__body">
+                <p>Да. Чаще всего берут отдельно сайт, SEO или бота. Но честно скажем, если без соседнего слоя результат будет слабым: например, SEO без нормальной структуры сайта или реклама без аналитики.</p>
+              </div>
+            </details>
+            <details class="faq-item" name="faq-services">
+              <summary>У меня уже есть сайт. Вы с ним работаете?</summary>
+              <div class="faq-item__body">
+                <p>Да, если сайт можно развивать: смотрим исходники, доступы и то, что уже сделано. Если сайт собран на конструкторе или в состоянии, где дешевле собрать заново, скажем об этом до договора.</p>
+              </div>
+            </details>
+            <details class="faq-item" name="faq-services">
+              <summary>Почему срок в калькуляторе отличается от срока в таблице?</summary>
+              <div class="faq-item__body">
+                <p>В таблице указан срок базовой комплектации. Калькулятор добавляет к нему половину срока каждого выбранного допа и округляет: часть работ идёт параллельно, а часть требует времени на согласование. Итог всё равно уточняем после брифа.</p>
+              </div>
+            </details>
+            <details class="faq-item" name="faq-services">
+              <summary>Как устроена оплата?</summary>
+              <div class="faq-item__body">
+                <p>Поэтапно: аванс за первый этап, затем оплата после сдачи каждого следующего. Для продвижения – раз в месяц по факту работ. Все суммы и этапы фиксируем в договоре, без «сюрпризов» в конце.</p>
+              </div>
+            </details>
+            <details class="faq-item" name="faq-services">
+              <summary>Что, если результат не понравится?</summary>
+              <div class="faq-item__body">
+                <p>Поэтому мы согласуем прототип до дизайна и показываем макет в живом виде. Правки в рамках согласованного этапа входят в работу. Если на каком-то этапе понимаем, что не совпадаем по видению, – честно обсуждаем это до перехода к следующему.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band__inner">
+          <div>
+            <h2 id="cta-title">Не знаете, с какого слоя начать?</h2>
+            <p>Опишите задачу в двух словах. Мы скажем, что делать первым, а что можно отложить – даже если это будет меньше, чем полный сайт.</p>
+          </div>
+          <div class="cta-band__actions">
+            <a class="btn btn--primary btn--lg" href="contacts.html#lead">Обсудить проект</a>
+            <button class="cta-band__email" type="button" data-copy="hello@sloy.example" data-copy-toast="Скопировано: hello@sloy.example (демо-адрес)">hello@sloy.example</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand brand--light" href="index.html" aria-label="Слой – на главную">
+            <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+              <rect width="32" height="32" fill="#101113" stroke="#F3F3EF" stroke-opacity=".3"/>
+              <path d="M6 12.5 16 7l10 5.5L16 18 6 12.5Z" fill="#FF4A1C"/>
+              <path d="m6 17.5 10 5.5 10-5.5" fill="none" stroke="#F3F3EF" stroke-width="2.4" stroke-linejoin="round"/>
+              <path d="m6 22.5 10 5.5 10-5.5" fill="none" stroke="#F3F3EF" stroke-width="2.4" stroke-linejoin="round" opacity=".55"/>
+            </svg>
+            <span class="brand__name">Слой</span>
+            <span class="brand__tag">демо</span>
+          </a>
+          <p>Студия сайтов и продвижения. Собираем сайт слоями – от смысла и кода до SEO, GEO и ботов.</p>
+        </div>
+        <nav class="footer__cols" aria-label="Подвал">
+          <div>
+            <h2>Разделы</h2>
+            <ul>
+              <li><a href="services.html">Услуги</a></li>
+              <li><a href="cases.html">Кейсы</a></li>
+              <li><a href="blog/index.html">Блог</a></li>
+              <li><a href="research.html">Исследования</a></li>
+              <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Услуги</h2>
+            <ul>
+              <li><a href="services.html#razrabotka">Разработка сайтов</a></li>
+              <li><a href="services.html#seo">SEO</a></li>
+              <li><a href="services.html#geo">GEO в ИИ-поиске</a></li>
+              <li><a href="services.html#analitika">Аналитика</a></li>
+              <li><a href="services.html#boty">Боты в мессенджерах</a></li>
+            </ul>
+          </div>
+          <div class="footer__col--wide">
+            <h2>Связь</h2>
+            <ul>
+              <li><button class="footer__copy" type="button" data-copy="hello@sloy.example" data-copy-toast="Скопировано: hello@sloy.example (демо-адрес)">hello@sloy.example</button></li>
+              <li><button class="footer__copy" type="button" data-demo-toast="Демо-режим: мессенджер вымышленный, написать по нему нельзя.">Telegram: @sloy_studio</button></li>
+              <li class="footer__muted">Пн–Пт, 10:00–19:00 МСК</li>
+              <li class="footer__muted">Работаем по всей России</li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> «Слой». Демо-концепт для портфолио.</p>
+        <p>Студия, клиенты, отзывы, цены и цифры вымышлены. Сайт не является публичной офертой, ничего не отправляет и не собирает.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

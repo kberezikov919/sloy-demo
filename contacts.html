@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Контакты – Слой · демо-концепт</title>
+  <meta name="description" content="Связаться со студией «Слой»: демо-форма заявки, контакты-заглушки и порядок работы. Вымышленная студия для портфолио.">
+  <meta name="theme-color" content="#F3F3EF">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/tektur-cyrillic-400-900.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/golos-text-cyrillic-400-900.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/contacts.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <div class="demo-bar" role="note">
+    <div class="container demo-bar__inner">
+      <span class="demo-bar__dot" aria-hidden="true"></span>
+      <p><strong>Демо-концепт.</strong> «Слой» – вымышленная студия. Форма ничего не отправляет и не сохраняет, почта и мессенджер – заглушки.</p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Слой – на главную">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" fill="#101113"/>
+          <path d="M6 12.5 16 7l10 5.5L16 18 6 12.5Z" fill="#FF4A1C"/>
+          <path d="m6 17.5 10 5.5 10-5.5" fill="none" stroke="#F3F3EF" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="m6 22.5 10 5.5 10-5.5" fill="none" stroke="#F3F3EF" stroke-width="2.4" stroke-linejoin="round" opacity=".55"/>
+        </svg>
+        <span class="brand__name">Слой</span>
+        <span class="brand__tag">демо</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <ul class="nav__list" id="site-menu">
+          <li class="nav__item"><a class="nav__link" href="services.html">Услуги</a></li>
+          <li class="nav__item"><a class="nav__link" href="cases.html">Кейсы</a></li>
+          <li class="nav__item"><a class="nav__link" href="blog/index.html">Блог</a></li>
+          <li class="nav__item"><a class="nav__link" href="research.html">Исследования</a></li>
+          <li class="nav__item"><a class="nav__link" href="contacts.html" aria-current="page">Контакты</a></li>
+          <li class="nav__item nav__mobile-only">
+            <a class="btn btn--primary btn--block" href="#lead">Обсудить проект</a>
+            <p class="nav__mobile-note">Пн–Пт, 10:00–19:00 МСК<br>hello@sloy.example</p>
+          </li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--primary btn--sm header__cta" href="#lead">Обсудить проект</a>
+        <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ Шапка ============ -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="crumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a>
+          <span class="crumbs__sep" aria-hidden="true">/</span>
+          <span aria-current="page">Контакты</span>
+        </nav>
+        <span class="kicker">Контакты</span>
+        <h1 class="page-hero__title" id="page-title" style="margin-top:16px;">Расскажите о задаче – вернёмся с планом</h1>
+        <p class="page-hero__lead">Опишите бизнес и что хочется сделать. В ответ – не прайс на 12 страниц, а понятный следующий шаг: с чего начать, сколько это займёт и в какую вилку уложится.</p>
+        <p class="page-hero__note">Всё на этой странице – демонстрационное: форма имитирует отправку, контакты вымышлены, сообщения никуда не уходят.</p>
+      </div>
+    </section>
+
+    <!-- ============ Форма и контакты ============ -->
+    <section class="section contacts-main" id="lead" aria-labelledby="lead-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="lead-title">Заявка в одном окне</h2>
+          <div class="section-head__aside">
+            <p>Заполните форму или напишите напрямую в почту либо Telegram. Первый ответ – в рабочий день, без звонков «просто уточнить» и давления.</p>
+          </div>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Форма -->
+          <div class="form-card" data-form-wrap>
+            <form class="lead-form" data-lead-form data-prefill action="#" method="post" novalidate>
+              <div class="form-card__title">Форма заявки · демо</div>
+
+              <div class="form-grid">
+                <div class="field">
+                  <label class="field__label" for="lead-name">Имя</label>
+                  <input class="field__control" id="lead-name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" data-required data-type="name" data-required-msg="Напишите, как к вам обращаться">
+                  <p class="field__error" hidden></p>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="lead-contact">Куда ответить</label>
+                  <input class="field__control" id="lead-contact" name="contact" type="text" autocomplete="email" placeholder="Телефон, @telegram или e-mail" data-required data-type="contact" data-required-msg="Оставьте телефон, @telegram или e-mail – куда ответить">
+                  <p class="field__error" hidden></p>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="lead-service">Что интересует</label>
+                  <select class="field__control" id="lead-service" name="service">
+                    <option value="unknown">Пока не знаю</option>
+                    <option value="landing">Лендинг</option>
+                    <option value="multipage">Многостраничный сайт</option>
+                    <option value="catalog">Сайт-каталог</option>
+                    <option value="shop">Интернет-магазин</option>
+                    <option value="custom">Разработка на заказ</option>
+                    <option value="seo">SEO</option>
+                    <option value="geo">GEO-продвижение в ИИ-поиске</option>
+                    <option value="analytics">Внедрение аналитики</option>
+                    <option value="content">Контент</option>
+                    <option value="support">Техподдержка</option>
+                    <option value="bot">Боты в мессенджерах</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="lead-budget">Ориентир по бюджету</label>
+                  <select class="field__control" id="lead-budget" name="budget">
+                    <option value="">Пока не знаю – обсудим</option>
+                    <option value="before-100">До 100 000 ₽</option>
+                    <option value="100-300">100 000 – 300 000 ₽</option>
+                    <option value="300-600">300 000 – 600 000 ₽</option>
+                    <option value="over-600">Более 600 000 ₽</option>
+                  </select>
+                </div>
+                <div class="field field--full">
+                  <label class="field__label" for="lead-message">Задача</label>
+                  <textarea class="field__control" id="lead-message" name="message" rows="5" placeholder="Что за бизнес, какая задача и к какому сроку. Если есть ссылка на текущий сайт – добавьте её."></textarea>
+                  <p class="field__hint">Достаточно пары предложений. Имя, контакт и согласие обязательны, остальное можно уточнить на созвоне.</p>
+                </div>
+              </div>
+
+              <div class="checkbox-wrap">
+                <label class="checkbox" for="lead-consent">
+                  <input id="lead-consent" name="consent" type="checkbox" value="yes" data-required data-required-msg="Нужно согласие на обработку данных – без него не получится принять заявку">
+                  <span>Согласен(на) на обработку персональных данных, чтобы со мной связались по заявке. Понимаю, что это демо-форма: данные никуда не уходят и не сохраняются.</span>
+                </label>
+                <p class="field__error" hidden></p>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn btn--primary btn--lg" type="submit">Отправить заявку</button>
+                <p class="form-note">Демо-режим: после нажатия кнопки появится сообщение об успехе, но запрос никуда не отправится. Никакие поля не сохраняются и не передаются.</p>
+              </div>
+            </form>
+
+            <div class="form-success" data-form-success hidden tabindex="-1">
+              <span class="form-success__mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#101113" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12.6l4.4 4.4L19 7.4"/>
+                </svg>
+              </span>
+              <h3 data-success-heading tabindex="-1">Спасибо, <span data-success-name>друг</span>! Заявка принята – в демо-режиме</h3>
+              <p>На самом деле ничего не отправлено: «Слой» – вымышленная студия, а форма нужна, чтобы показать, как это работает на живом сайте.</p>
+              <p class="form-success__small">В настоящем проекте здесь было бы подтверждение с номером заявки и временем ответа, а письмо – у менеджера.</p>
+              <div class="form-success__actions">
+                <button class="btn btn--outline" type="button" data-form-reset>Заполнить ещё раз</button>
+                <a class="btn btn--primary" href="services.html#smeta">Прикинуть смету</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Контакты и шаги -->
+          <aside class="contact-aside" aria-label="Контакты и порядок работы">
+            <div class="contact-card">
+              <div class="contact-card__head">
+                <span>Прямые контакты · демо</span>
+                <b>Пн–Пт, 10:00–19:00 МСК</b>
+              </div>
+              <ul class="contact-list">
+                <li class="contact-item">
+                  <span class="contact-item__label">Почта</span>
+                  <button class="contact-item__value" type="button" data-copy="hello@sloy.example" data-copy-toast="Скопировано: hello@sloy.example (демо-адрес)">hello@sloy.example<span class="contact-item__hint">копировать</span></button>
+                </li>
+                <li class="contact-item">
+                  <span class="contact-item__label">Telegram</span>
+                  <button class="contact-item__value" type="button" data-demo-toast="Демо-режим: мессенджер вымышленный, написать по нему нельзя.">@sloy_studio<span class="contact-item__hint">демо</span></button>
+                </li>
+                <li class="contact-item">
+                  <span class="contact-item__label">Телефон</span>
+                  <button class="contact-item__value" type="button" data-copy="+7 900 000-00-00" data-copy-toast="Скопировано: +7 900 000-00-00 (демо-номер)">+7 900 000-00-00<span class="contact-item__hint">копировать</span></button>
+                </li>
+                <li class="contact-item contact-item--text">
+                  <span class="contact-item__label">География</span>
+                  <span class="contact-item__value">Онлайн по всей России · встречи в видеозвонке</span>
+                </li>
+              </ul>
+              <p class="contact-card__foot">Адрес и реквизиты в демо не указаны: студия вымышленная, офиса у неё нет. Кнопки копирования и мессенджер – заглушки.</p>
+            </div>
+
+            <div class="steps-card">
+              <div class="steps-card__title">Что будет после заявки</div>
+              <ol class="steps-list">
+                <li>
+                  <span class="steps-list__num">01</span>
+                  <div>
+                    <strong>Отвечаем в рабочий день</strong>
+                    <p>Задаём два-три уточняющих вопроса о бизнесе и задаче.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="steps-list__num">02</span>
+                  <div>
+                    <strong>Созвон на 20–30 минут</strong>
+                    <p>Разбираем задачу, сроки и ориентир по бюджету. Без презентаций и давления.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="steps-list__num">03</span>
+                  <div>
+                    <strong>Присылаем план и вилку сметы</strong>
+                    <p>Что делаем, в каком порядке, за какой срок – в одном понятном документе.</p>
+                  </div>
+                </li>
+              </ol>
+              <p class="steps-card__note">В демо-версии эти шаги не происходят: это описание того, как процесс устроен в концепте.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section section--white" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="faq-title">Частые вопросы перед заявкой</h2>
+          <div class="section-head__aside">
+            <p>Коротко о том, что обычно спрашивают перед первым сообщением.</p>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Что прислать, чтобы получить точную оценку?</summary>
+            <div class="faq-item__body">
+              <p>Ссылку на текущий сайт, если он есть, и пару примеров, которые нравятся или не нравятся. Если ничего нет – достаточно короткого рассказа о бизнесе и задачи.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Сколько ждать ответа?</summary>
+            <div class="faq-item__body">
+              <p>В рабочие дни отвечаем в течение дня, если заявка пришла вечером или в выходные – в ближайший рабочий день. В демо-версии ответа не будет: форма ничего не отправляет.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Вы работаете с другими городами?</summary>
+            <div class="faq-item__body">
+              <p>Да, по всей России и онлайн. Встречи проводим в видеозвонке, документы и задачи ведём в переписке и общей папке проекта.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Можно ли приехать в офис?</summary>
+            <div class="faq-item__body">
+              <p>Офиса у «Слоя» нет, и адрес поэтому не указан. Это вымышленная студия для портфолио: все контакты на странице – демонстрационные заглушки.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Что происходит с данными из формы?</summary>
+            <div class="faq-item__body">
+              <p>Ничего: форма на этом сайте – демонстрационная. Она проверяет заполнение полей и показывает экран успеха, но не отправляет запросы и ничего не сохраняет.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand brand--light" href="index.html" aria-label="Слой – на главную">
+            <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+              <rect width="32" height="32" fill="#101113" stroke="#F3F3EF" stroke-opacity=".3"/>
+              <path d="M6 12.5 16 7l10 5.5L16 18 6 12.5Z" fill="#FF4A1C"/>
+              <path d="m6 17.5 10 5.5 10-5.5" fill="none" stroke="#F3F3EF" stroke-width="2.4" stroke-linejoin="round"/>
+              <path d="m6 22.5 10 5.5 10-5.5" fill="none" stroke="#F3F3EF" stroke-width="2.4" stroke-linejoin="round" opacity=".55"/>
+            </svg>
+            <span class="brand__name">Слой</span>
+            <span class="brand__tag">демо</span>
+          </a>
+          <p>Студия сайтов и продвижения. Собираем сайт слоями – от смысла и кода до SEO, GEO и ботов.</p>
+        </div>
+        <nav class="footer__cols" aria-label="Подвал">
+          <div>
+            <h2>Разделы</h2>
+            <ul>
+              <li><a href="services.html">Услуги</a></li>
+              <li><a href="cases.html">Кейсы</a></li>
+              <li><a href="blog/index.html">Блог</a></li>
+              <li><a href="research.html">Исследования</a></li>
+              <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Услуги</h2>
+            <ul>
+              <li><a href="services.html#razrabotka">Разработка сайтов</a></li>
+              <li><a href="services.html#seo">SEO</a></li>
+              <li><a href="services.html#geo">GEO в ИИ-поиске</a></li>
+              <li><a href="services.html#analitika">Аналитика</a></li>
+              <li><a href="services.html#boty">Боты в мессенджерах</a></li>
+            </ul>
+          </div>
+          <div class="footer__col--wide">
+            <h2>Связь</h2>
+            <ul>
+              <li><button class="footer__copy" type="button" data-copy="hello@sloy.example" data-copy-toast="Скопировано: hello@sloy.example (демо-адрес)">hello@sloy.example</button></li>
+              <li><button class="footer__copy" type="button" data-demo-toast="Демо-режим: мессенджер вымышленный, написать по нему нельзя.">Telegram: @sloy_studio</button></li>
+              <li class="footer__muted">Пн–Пт, 10:00–19:00 МСК</li>
+              <li class="footer__muted">Работаем по всей России</li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> «Слой». Демо-концепт для портфолио.</p>
+        <p>Студия, клиенты, отзывы, цены и цифры вымышлены. Сайт не является публичной офертой, ничего не отправляет и не собирает.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

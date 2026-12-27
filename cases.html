@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Кейсы – Слой · демо-концепт</title>
+  <meta name="description" content="Три демо-кейса студии «Слой»: каталог питомника, лендинг с калькулятором и ботом, портфолио мебельной мастерской. Вымышленные клиенты и цифры.">
+  <meta name="theme-color" content="#F3F3EF">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/tektur-cyrillic-400-900.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/golos-text-cyrillic-400-900.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/cases.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <div class="demo-bar" role="note">
+    <div class="container demo-bar__inner">
+      <span class="demo-bar__dot" aria-hidden="true"></span>
+      <p><strong>Демо-концепт.</strong> «Слой» – вымышленная студия. Услуги, цены, кейсы и цифры придуманы для портфолио, формы ничего не отправляют.</p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Слой – на главную">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" fill="#101113"/>
+          <path d="M6 12.5 16 7l10 5.5L16 18 6 12.5Z" fill="#FF4A1C"/>
+          <path d="m6 17.5 10 5.5 10-5.5" fill="none" stroke="#F3F3EF" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="m6 22.5 10 5.5 10-5.5" fill="none" stroke="#F3F3EF" stroke-width="2.4" stroke-linejoin="round" opacity=".55"/>
+        </svg>
+        <span class="brand__name">Слой</span>
+        <span class="brand__tag">демо</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <ul class="nav__list" id="site-menu">
+          <li class="nav__item"><a class="nav__link" href="services.html">Услуги</a></li>
+          <li class="nav__item"><a class="nav__link" href="cases.html" aria-current="page">Кейсы</a></li>
+          <li class="nav__item"><a class="nav__link" href="blog/index.html">Блог</a></li>
+          <li class="nav__item"><a class="nav__link" href="research.html">Исследования</a></li>
+          <li class="nav__item"><a class="nav__link" href="contacts.html">Контакты</a></li>
+          <li class="nav__item nav__mobile-only">
+            <a class="btn btn--primary btn--block" href="contacts.html#lead">Обсудить проект</a>
+            <p class="nav__mobile-note">Пн–Пт, 10:00–19:00 МСК<br>hello@sloy.example</p>
+          </li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--primary btn--sm header__cta" href="contacts.html#lead">Обсудить проект</a>
+        <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ Шапка ============ -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="crumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a>
+          <span class="crumbs__sep" aria-hidden="true">/</span>
+          <span aria-current="page">Кейсы</span>
+        </nav>
+        <span class="kicker">Демо-кейсы</span>
+        <h1 class="page-hero__title" id="page-title" style="margin-top:16px;">Три задачи – три разных слоя работы</h1>
+        <p class="page-hero__lead">Настоящих клиентов у вымышленной студии нет, поэтому здесь демо-кейсы. Они показывают ход мысли: с какой задачи начинаем, что делаем и как это выглядит на экране.</p>
+        <p class="page-hero__note">Клиенты, отзывы, сроки и цифры результатов вымышлены и нужны только для портфолио. Визуалы собраны на CSS и SVG – это схемы, а не скриншоты реальных проектов.</p>
+        <div class="case-jump" aria-label="Перейти к кейсу">
+          <a href="#severny-sad"><span>01</span> Северный сад</a>
+          <a href="#etazhi-tepla"><span>02</span> Этажи тепла</a>
+          <a href="#kraft-mebel"><span>03</span> Крафт-мебель</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Короткий указатель ============ -->
+    <section class="section section--tight" aria-label="Кратко о кейсах">
+      <div class="container">
+        <div class="case-index">
+          <a href="#severny-sad">
+            <span class="case-index__meta"><span>Питомник растений</span><span>2026</span></span>
+            <span class="case-index__name">«Северный сад»</span>
+            <span class="case-index__result">Каталог, SEO и GEO. +64% заявок с сайта – демо-цифра.</span>
+          </a>
+          <a href="#etazhi-tepla">
+            <span class="case-index__meta"><span>Монтаж отопления</span><span>2025</span></span>
+            <span class="case-index__name">«Этажи тепла»</span>
+            <span class="case-index__result">Лендинг, калькулятор и бот. ×2,1 заявок с рекламы – демо-цифра.</span>
+          </a>
+          <a href="#kraft-mebel">
+            <span class="case-index__meta"><span>Мебельная мастерская</span><span>2025</span></span>
+            <span class="case-index__name">«Крафт-мебель»</span>
+            <span class="case-index__result">Портфолио и контент. +48% обращений за 3 месяца – демо-цифра.</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Кейс 1 ============ -->
+    <article class="case-study case-study--catalog" id="severny-sad" aria-labelledby="case-sad-title">
+      <div class="container">
+        <header class="case-head">
+          <div>
+            <div class="case-head__meta">
+              <span class="case-head__num">Кейс 01</span>
+              <span class="tag-row"><span class="tag">Каталог</span><span class="tag">SEO</span><span class="tag">GEO</span></span>
+              <span>Питомник растений · 2026 · 8 недель</span>
+            </div>
+            <h2 id="case-sad-title">«Северный сад»: каталог вместо прайса в PDF</h2>
+          </div>
+          <p class="case-head__summary">У питомника были отличные растения и прайс в PDF. Мы собрали каталог с ценами и наличием, разложили страницы по запросам и подготовили ответы для ИИ-поиска.</p>
+        </header>
+
+        <div class="case-body">
+          <div class="case-visual">
+            <div class="visual-stage">
+              <div class="browser sad-mock" aria-hidden="true">
+                <div class="browser__bar">
+                  <span class="browser__dots"><i></i><i></i><i></i></span>
+                  <span class="browser__url">severny-sad.example/catalog/yabloni</span>
+                </div>
+                <div class="sad-top">
+                  <span class="sad-logo">Северный сад</span>
+                  <span class="sad-nav"><span>Каталог</span><span>Доставка</span><span>Посадка</span><span>Контакты</span></span>
+                </div>
+                <div class="sad-search">яблоня зимостойкая</div>
+                <div class="sad-chips"><span>Все</span><span>Яблони</span><span>Хвойные</span><span>Гортензии</span><span>Смородина</span></div>
+                <div class="sad-grid">
+                  <div class="sad-card">
+                    <span class="sad-card__pic">
+                      <svg viewBox="0 0 40 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 45V22"/><path d="M20 32c-8 0-13-4-15-11 8-1 14 2 15 9"/><path d="M20 27c7 0 12-4 14-10-7-1-13 2-14 8"/><circle cx="13" cy="15" r="2.2" fill="#FF4A1C" stroke="none"/><circle cx="26" cy="18" r="2.2" fill="#FF4A1C" stroke="none"/><path d="M9 45h22"/>
+                      </svg>
+                    </span>
+                    <div>
+                      <div class="sad-card__name">Яблоня «Уральское наливное»</div>
+                      <div class="sad-card__price">от 1 900 ₽</div>
+                      <span class="sad-card__stock">в наличии</span>
+                    </div>
+                  </div>
+                  <div class="sad-card">
+                    <span class="sad-card__pic">
+                      <svg viewBox="0 0 40 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 45V24"/><path d="M15 45c0-7 9-11 5-21"/><circle cx="12" cy="16" r="5"/><circle cx="24" cy="13" r="6"/><circle cx="29" cy="22" r="4.5"/><circle cx="10" cy="25" r="4"/><path d="M20 35c4-2 7-1 9 2"/>
+                      </svg>
+                    </span>
+                    <div>
+                      <div class="sad-card__name">Гортензия «Лаймлайт»</div>
+                      <div class="sad-card__price">от 2 400 ₽</div>
+                      <span class="sad-card__stock">в наличии</span>
+                    </div>
+                  </div>
+                  <div class="sad-card">
+                    <span class="sad-card__pic">
+                      <svg viewBox="0 0 40 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 6 31 27H9L20 6Z"/><path d="M20 17 34 36H6l14-19Z"/><path d="M20 36v9"/><path d="M14 45h12"/>
+                      </svg>
+                    </span>
+                    <div>
+                      <div class="sad-card__name">Туя западная «Смарагд»</div>
+                      <div class="sad-card__price">от 3 100 ₽</div>
+                      <span class="sad-card__stock">в наличии</span>
+                    </div>
+                  </div>
+                  <div class="sad-card">
+                    <span class="sad-card__pic">
+                      <svg viewBox="0 0 40 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 45V20"/><path d="M20 28c-7 0-11-3-13-9 7-1 12 2 13 7"/><path d="M20 23c6 0 10-3 12-8-6-1-11 2-12 6"/><circle cx="16" cy="38" r="2" fill="#FF4A1C" stroke="none"/><circle cx="23" cy="39" r="2" fill="#FF4A1C" stroke="none"/><circle cx="19" cy="43" r="2" fill="#FF4A1C" stroke="none"/><path d="M10 45h20"/>
+                      </svg>
+                    </span>
+                    <div>
+                      <div class="sad-card__name">Смородина «Алтайская»</div>
+                      <div class="sad-card__price">от 900 ₽</div>
+                      <span class="sad-card__stock">в наличии</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ai-card" aria-hidden="true">
+                <span class="ai-card__label">ИИ-поиск · демо-ответ</span>
+                <div class="ai-card__q">Где купить зимостойкие саженцы яблони в Казани?</div>
+                <p class="ai-card__a">Среди вариантов – питомник <mark>«Северный сад»</mark>: зимостойкие сорта, наличие на сайте и доставка по Татарстану.</p>
+                <span class="ai-card__src">Источник: severny-sad.example → каталог яблонь</span>
+              </div>
+            </div>
+            <p class="visual-caption"><span>Схема: каталог с ценой, сортом и наличием + ответ ИИ-поиска</span><span>демо-визуал</span></p>
+          </div>
+
+          <div class="case-aside">
+            <div>
+              <h3 class="case-block__title">Задача</h3>
+              <p>Клиенты приходили по сарафанному радио и звонили с одним и тем же: «А что у вас есть? А сколько стоит? А зимостойкое?». Прайс в PDF устаревал за неделю, а сайт не показывал наличие.</p>
+            </div>
+            <div>
+              <h3 class="case-block__title">Что сделали</h3>
+              <ul class="check-list">
+                <li>Собрали каталог из 60 позиций: сорт, цена, наличие, зона морозостойкости.</li>
+                <li>Разложили страницы по запросам: «саженцы яблони Казань», «туя Смарагд купить» и десятки других.</li>
+                <li>Добавили ответы на частые вопросы и разметку, чтобы данные считывали поиск и ИИ-ассистенты.</li>
+                <li>Настроили цели на звонок, заявку и переход в мессенджер.</li>
+              </ul>
+            </div>
+            <div class="case-metrics" aria-label="Результаты кейса – демо-данные">
+              <div class="case-metric">
+                <span class="case-metric__value case-metric__value--accent">+64%</span>
+                <span class="case-metric__label">заявок с сайта</span>
+              </div>
+              <div class="case-metric">
+                <span class="case-metric__value">−28%</span>
+                <span class="case-metric__label">стоимость заявки</span>
+              </div>
+              <div class="case-metric">
+                <span class="case-metric__value">60</span>
+                <span class="case-metric__label">позиций в каталоге</span>
+              </div>
+            </div>
+            <figure class="case-quote">
+              <blockquote>«Раньше я по телефону объясняла одно и то же. Теперь отправляю ссылку на каталог – и человек приходит с уже выбранным сортом».</blockquote>
+              <figcaption><strong>Анна Ковалёва</strong>, владелица питомника «Северный сад» · вымышленный клиент, цифры демонстрационные</figcaption>
+            </figure>
+            <div class="case-aside__actions">
+              <a class="btn btn--primary" href="contacts.html?service=catalog#lead">Хочу такой же каталог</a>
+              <a class="link-arrow" href="services.html#smeta">Прикинуть смету</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ============ Кейс 2 ============ -->
+    <article class="case-study case-study--white case-study--flip" id="etazhi-tepla" aria-labelledby="case-teplo-title">
+      <div class="container">
+        <header class="case-head">
+          <div>
+            <div class="case-head__meta">
+              <span class="case-head__num">Кейс 02</span>
+              <span class="tag-row"><span class="tag">Лендинг</span><span class="tag">Калькулятор</span><span class="tag">Бот</span></span>
+              <span>Монтаж отопления · 2025 · 6 недель</span>
+            </div>
+            <h2 id="case-teplo-title">«Этажи тепла»: калькулятор и бот вместо допроса по телефону</h2>
+          </div>
+          <p class="case-head__summary">Посетитель считает вилку сметы, бот собирает вводные и записывает на замер. Менеджер звонит уже подготовленным – а часть заявок приходит, когда офис закрыт.</p>
+        </header>
+
+        <div class="case-body">
+          <div class="case-visual">
+            <div class="visual-stage teplo-stage">
+              <div class="teplo-scene" aria-hidden="true">
+                <div class="calc-mock">
+                  <div class="calc-mock__label"><span>Калькулятор отопления</span><b>демо</b></div>
+                  <div class="calc-mock__title">Дом или квартира?</div>
+                  <div class="calc-mock__tabs"><span>Дом</span><span>Квартира</span></div>
+                  <div class="calc-mock__row"><span>Площадь</span><strong>120 м²</strong></div>
+                  <div class="calc-mock__slider"><i></i></div>
+                  <div class="calc-mock__row"><span>Этажей</span><strong>2</strong></div>
+                  <div class="calc-mock__row"><span>Обогрев</span><strong>Радиаторы</strong></div>
+                  <div class="calc-mock__result">
+                    <span>Ориентир<br>по смете</span>
+                    <strong>от 148 000 ₽</strong>
+                  </div>
+                  <div class="calc-mock__btn">Записаться на замер</div>
+                  <div class="calc-mock__note">Точная сумма – после замера</div>
+                </div>
+
+                <div class="phone-mock">
+                  <div class="phone-mock__top">
+                    <span class="phone-mock__ava">ЭТ</span>
+                    <span>
+                      <span class="phone-mock__name">Этажи тепла · бот</span><br>
+                      <span class="phone-mock__status">отвечает сразу</span>
+                    </span>
+                  </div>
+                  <div class="phone-mock__chat">
+                    <div class="bubble bubble--bot">Здравствуйте! Соберу вводные для замера. Дом или квартира?</div>
+                    <div class="bubble bubble--user">Дом, 120 м²</div>
+                    <div class="bubble bubble--bot">Понял. Когда удобно принять инженера?</div>
+                    <div class="bubble bubble--user">В субботу, после 11:00</div>
+                    <div class="bubble bubble--accent"><b>Записал.</b> Инженер приедет в субботу с 11:00 до 13:00. Заявка передана менеджеру.</div>
+                  </div>
+                  <div class="phone-mock__input"><span>Написать сообщение</span><i></i></div>
+                </div>
+              </div>
+            </div>
+            <p class="visual-caption"><span>Схема: калькулятор на лендинге и бот, который доводит до замера</span><span>демо-визуал</span></p>
+          </div>
+
+          <div class="case-aside">
+            <div>
+              <h3 class="case-block__title">Задача</h3>
+              <p>Заявки шли только по звонку. Менеджер по 15 минут выяснял площадь, этажность и тип дома, а половина звонков приходила не в рабочие часы. Реклама вела на общую страницу услуг.</p>
+            </div>
+            <div>
+              <h3 class="case-block__title">Что сделали</h3>
+              <ul class="check-list">
+                <li>Собрали лендинг вокруг одного действия – расчёта и записи на замер.</li>
+                <li>Добавили калькулятор, который показывает вилку и честно не обещает точную смету.</li>
+                <li>Написали сценарий бота для Telegram и MAX: вводные, запись, передача менеджеру.</li>
+                <li>Связали рекламу, посадочную и бота, чтобы видеть источник каждой заявки.</li>
+              </ul>
+            </div>
+            <div class="case-metrics" aria-label="Результаты кейса – демо-данные">
+              <div class="case-metric">
+                <span class="case-metric__value case-metric__value--accent">×2,1</span>
+                <span class="case-metric__label">заявок с рекламы</span>
+              </div>
+              <div class="case-metric">
+                <span class="case-metric__value">37%</span>
+                <span class="case-metric__label">заявок проходят через бота</span>
+              </div>
+              <div class="case-metric">
+                <span class="case-metric__value">6</span>
+                <span class="case-metric__label">недель до запуска</span>
+              </div>
+            </div>
+            <figure class="case-quote">
+              <blockquote>«Калькулятор отсекает любопытных, а бот доводит до замера. Менеджер теперь говорит с человеком, который уже понимает порядок цен».</blockquote>
+              <figcaption><strong>Илья Романов</strong>, основатель «Этажей тепла» · вымышленный клиент, цифры демонстрационные</figcaption>
+            </figure>
+            <div class="case-aside__actions">
+              <a class="btn btn--primary" href="contacts.html?service=landing#lead">Хочу лендинг с калькулятором</a>
+              <a class="link-arrow" href="services.html#boty">Подробнее о ботах</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ============ Кейс 3 ============ -->
+    <article class="case-study" id="kraft-mebel" aria-labelledby="case-kraft-title">
+      <div class="container">
+        <header class="case-head">
+          <div>
+            <div class="case-head__meta">
+              <span class="case-head__num">Кейс 03</span>
+              <span class="tag-row"><span class="tag">Портфолио</span><span class="tag">Контент</span><span class="tag">Поддержка</span></span>
+              <span>Мебельная мастерская · 2025 · 5 недель</span>
+            </div>
+            <h2 id="case-kraft-title">«Крафт-мебель»: портфолио, в котором видно задачу и цену</h2>
+          </div>
+          <p class="case-head__summary">12 проектов с задачей, материалами и вилкой бюджета. Сайт отвечает на вопросы до звонка и показывает уровень мастерской без лишнего глянца.</p>
+        </header>
+
+        <div class="case-body">
+          <div class="case-visual">
+            <div class="visual-stage">
+              <div class="folio-mock" aria-hidden="true">
+                <div class="folio-top">
+                  <span class="folio-logo">Крафт-мебель</span>
+                  <span class="folio-note">избранные проекты · 12 работ</span>
+                </div>
+                <div class="folio-filters"><span>Все</span><span>Кухни</span><span>Хранение</span><span>Столовая</span><span>Гостиная</span></div>
+                <div class="folio-grid">
+                  <div class="folio-tile">
+                    <span class="folio-tile__art">
+                      <svg viewBox="0 0 160 100" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 74h124"/><path d="M24 56h112v18H24z"/><path d="M24 56V40h34v16M80 56V40h34v16"/><path d="M38 56v18M48 56v18M96 56v18M106 56v18"/><path d="M58 40V30h22v10"/><path d="M66 30V22h6v8"/><path d="M58 30v10M80 30v10"/><path d="M68 74v12M92 74v12"/>
+                      </svg>
+                    </span>
+                    <div class="folio-tile__body">
+                      <div class="folio-tile__name">Кухня в дубе</div>
+                      <div class="folio-tile__desc">Дуб, эмаль, 4,2 м. Встроенная техника и остров.</div>
+                      <div class="folio-tile__meta"><span>4 недели</span><b>от 380 000 ₽</b></div>
+                    </div>
+                  </div>
+                  <div class="folio-tile">
+                    <span class="folio-tile__art folio-tile__art--dark">
+                      <svg viewBox="0 0 160 100" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M48 86V14h64v72z"/><path d="M80 14v72"/><path d="M56 14v72M104 14v72"/><path d="M74 50h3M83 50h3"/><path d="M40 86h80"/>
+                      </svg>
+                    </span>
+                    <div class="folio-tile__body">
+                      <div class="folio-tile__name">Шкаф-купе</div>
+                      <div class="folio-tile__desc">ЛДСП, зеркало, три двери. Встроен в нишу.</div>
+                      <div class="folio-tile__meta"><span>2 недели</span><b>от 96 000 ₽</b></div>
+                    </div>
+                  </div>
+                  <div class="folio-tile">
+                    <span class="folio-tile__art folio-tile__art--accent">
+                      <svg viewBox="0 0 160 100" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 44h116v10H22z"/><path d="M34 54v30M126 54v30"/><path d="M48 54l8 22M112 54l-8 22"/><path d="M34 76h92"/><circle cx="64" cy="36" r="7"/><path d="M64 29v-8M72 34l8-3"/>
+                      </svg>
+                    </span>
+                    <div class="folio-tile__body">
+                      <div class="folio-tile__name">Обеденный стол</div>
+                      <div class="folio-tile__desc">Массив ясеня, 180 см. Масло с тёплым тоном.</div>
+                      <div class="folio-tile__meta"><span>10 дней</span><b>от 74 000 ₽</b></div>
+                    </div>
+                  </div>
+                  <div class="folio-tile">
+                    <span class="folio-tile__art">
+                      <svg viewBox="0 0 160 100" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M40 88V12h80v76z"/><path d="M40 34h80M40 56h80M40 76h80"/><path d="M80 12v22M58 34v22M102 34v22M80 56v20"/><path d="M30 88h100"/><path d="M46 44h10M104 66h10"/>
+                      </svg>
+                    </span>
+                    <div class="folio-tile__body">
+                      <div class="folio-tile__name">Стеллаж в гостиную</div>
+                      <div class="folio-tile__desc">Металл, орех, шесть секций. Под ТВ и книги.</div>
+                      <div class="folio-tile__meta"><span>2 недели</span><b>от 58 000 ₽</b></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="visual-caption"><span>Схема портфолио: проект, материалы, срок и вилка бюджета</span><span>демо-визуал</span></p>
+          </div>
+
+          <div class="case-aside">
+            <div>
+              <h3 class="case-block__title">Задача</h3>
+              <p>Мастерская делала сильные проекты, но в соцсетях они терялись в ленте. Клиенты не понимали, что именно умеет мастерская, сколько это стоит и с чего начать.</p>
+            </div>
+            <div>
+              <h3 class="case-block__title">Что сделали</h3>
+              <ul class="check-list">
+                <li>Разложили 12 проектов по задачам: кухня, хранение, столовая, гостиная.</li>
+                <li>В каждый проект добавили материалы, срок, вилку бюджета и короткую историю.</li>
+                <li>Собрали обложки без «глянца»: чертежи, фактуры и детали.</li>
+                <li>Написали тексты о мастерской и процессе: замер, проект, сборка, доставка.</li>
+                <li>Подготовили страницы к поиску и передали команде простую инструкцию обновления.</li>
+              </ul>
+            </div>
+            <div class="case-metrics" aria-label="Результаты кейса – демо-данные">
+              <div class="case-metric">
+                <span class="case-metric__value case-metric__value--accent">+48%</span>
+                <span class="case-metric__label">обращений за 3 месяца</span>
+              </div>
+              <div class="case-metric">
+                <span class="case-metric__value">3,5 мин</span>
+                <span class="case-metric__label">среднее время на сайте</span>
+              </div>
+              <div class="case-metric">
+                <span class="case-metric__value">12</span>
+                <span class="case-metric__label">проектов в портфолио</span>
+              </div>
+            </div>
+            <figure class="case-quote">
+              <blockquote>«К нам стали приходить с фразой „видел ваш стол в портфолио“. Это другой разговор – сразу про задачу и бюджет».</blockquote>
+              <figcaption><strong>Мария Лебедева</strong>, основательница «Крафт-мебели» · вымышленный клиент, цифры демонстрационные</figcaption>
+            </figure>
+            <div class="case-aside__actions">
+              <a class="btn btn--primary" href="contacts.html?service=multipage#lead">Хочу портфолио для мастерской</a>
+              <a class="link-arrow" href="services.html#kontent">Подробнее о контенте</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ============ Что общего ============ -->
+    <section class="section section--dark" aria-labelledby="common-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="common-title">Три разные задачи – одна логика</h2>
+          <div class="section-head__aside">
+            <p>Кейсы вымышленные, но подход к работе – нет. Вот что объединяет все три проекта.</p>
+          </div>
+        </div>
+        <div class="common-grid">
+          <div class="common-item">
+            <span class="common-item__num">01</span>
+            <h3>Сначала вопрос клиента</h3>
+            <p>Не «что мы умеем», а «что ищет человек» – и какие страницы дают понятный ответ. Поэтому сайт начинается с карты смыслов, а не с выбора цвета.</p>
+          </div>
+          <div class="common-item">
+            <span class="common-item__num">02</span>
+            <h3>Цена и следующий шаг</h3>
+            <p>Каталог с наличием, калькулятор или вилка бюджета снимают страх и сокращают пустые звонки. У посетителя всегда есть один понятный следующий шаг.</p>
+          </div>
+          <div class="common-item">
+            <span class="common-item__num">03</span>
+            <h3>Измеримый результат</h3>
+            <p>До запуска договариваемся, какие цифры считаем: заявки, звонки, стоимость обращения. Цифры в этих кейсах вымышлены, но привычка сверяться с цифрами – настоящая.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band__inner">
+          <div>
+            <h2 id="cta-title">Узнали свою задачу?</h2>
+            <p>Расскажите, что за бизнес и что сейчас мешает. Предложим, с какого слоя начать, и назовём вилку по срокам и бюджету.</p>
+          </div>
+          <div class="cta-band__actions">
+            <a class="btn btn--primary btn--lg" href="contacts.html#lead">Обсудить проект</a>
+            <button class="cta-band__email" type="button" data-copy="hello@sloy.example" data-copy-toast="Скопировано: hello@sloy.example (демо-адрес)">hello@sloy.example</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand brand--light" href="index.html" aria-label="Слой – на главную">
+            <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+              <rect width="32" height="32" fill="#101113" stroke="#F3F3EF" stroke-opacity=".3"/>
+              <path d="M6 12.5 16 7l10 5.5L16 18 6 12.5Z" fill="#FF4A1C"/>
+              <path d="m6 17.5 10 5.5 10-5.5" fill="none" stroke="#F3F3EF" stroke-width="2.4" stroke-linejoin="round"/>
+              <path d="m6 22.5 10 5.5 10-5.5" fill="none" stroke="#F3F3EF" stroke-width="2.4" stroke-linejoin="round" opacity=".55"/>
+            </svg>
+            <span class="brand__name">Слой</span>
+            <span class="brand__tag">демо</span>
+          </a>
+          <p>Студия сайтов и продвижения. Собираем сайт слоями – от смысла и кода до SEO, GEO и ботов.</p>
+        </div>
+        <nav class="footer__cols" aria-label="Подвал">
+          <div>
+            <h2>Разделы</h2>
+            <ul>
+              <li><a href="services.html">Услуги</a></li>
+              <li><a href="cases.html">Кейсы</a></li>
+              <li><a href="blog/index.html">Блог</a></li>
+              <li><a href="research.html">Исследования</a></li>
+              <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Услуги</h2>
+            <ul>
+              <li><a href="services.html#razrabotka">Разработка сайтов</a></li>
+              <li><a href="services.html#seo">SEO</a></li>
+              <li><a href="services.html#geo">GEO в ИИ-поиске</a></li>
+              <li><a href="services.html#analitika">Аналитика</a></li>
+              <li><a href="services.html#boty">Боты в мессенджерах</a></li>
+            </ul>
+          </div>
+          <div class="footer__col--wide">
+            <h2>Связь</h2>
+            <ul>
+              <li><button class="footer__copy" type="button" data-copy="hello@sloy.example" data-copy-toast="Скопировано: hello@sloy.example (демо-адрес)">hello@sloy.example</button></li>
+              <li><button class="footer__copy" type="button" data-demo-toast="Демо-режим: мессенджер вымышленный, написать по нему нельзя.">Telegram: @sloy_studio</button></li>
+              <li class="footer__muted">Пн–Пт, 10:00–19:00 МСК</li>
+              <li class="footer__muted">Работаем по всей России</li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> «Слой». Демо-концепт для портфолио.</p>
+        <p>Студия, клиенты, отзывы, цены и цифры вымышлены. Сайт не является публичной офертой, ничего не отправляет и не собирает.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
