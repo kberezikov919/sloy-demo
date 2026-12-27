@@ -157,8 +157,9 @@
 .layers__stack {
   position: absolute;
   left: 50%;
-  top: calc(50% - 7px);
-  width: min(55%, 310px, 82cqh);
+  /* Центр стопки – ниже строки «5 слоёв · 01–05 / схема»: верхний угол не заходит на подписи */
+  top: calc(50% + 44px - 10cqh);
+  width: min(55%, 310px, calc(139cqh - 225px));
   aspect-ratio: 1.52 / 1;
   transform-style: preserve-3d;
   transform: translate(-50%, -50%) rotateX(57deg) rotateZ(-36deg);
